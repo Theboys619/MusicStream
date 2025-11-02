@@ -1,0 +1,118 @@
+<link rel="stylesheet" href="/styles/zones.css" />
+
+<!-- Zones List View -->
+<div id="zones-list-view">
+    <div class="header header-left">
+        <div class="header-content">
+            <h2 class="header-title">Manage Zones</h2>
+        </div>
+    </div>
+    <div id="zone-card-list" class="zone-card-list view-content">
+        <!-- Zone cards will be populated here by JavaScript -->
+    </div>
+</div>
+
+<!-- Zone Detail View -->
+<div id="zone-detail-view" style="display: none;">
+    <!-- Zone Header -->
+    <div id="zone-header">
+        <button id="back-to-zones-btn" class="back-btn">
+            <span class="material-symbols-outlined">arrow_back</span>
+            <span class="back-btn-text">Back to Zones</span>
+        </button>
+        <div class="zone-header-content">
+            <div class="zone-info">
+                <h1 id="zone-title">Zone Name</h1>
+                <div class="zone-meta">
+                    <span id="zone-queue-count">0 songs in queue</span>
+                    <span class="separator">•</span>
+                    <span id="zone-listener-count">0 listeners</span>
+                </div>
+            </div>
+            <div class="zone-status-indicator">
+                <div id="zone-status-icon" class="status-icon material-symbols-filled">circle</div>
+                <span id="zone-status-text">Active</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Now Playing Section -->
+    <div id="now-playing-section">
+        <div class="now-playing-card">
+            <div class="now-playing-image">
+                <img id="current-track-image" src="/images/daydreams.jpg" alt="Current Track" />
+                <div class="play-indicator">
+                    <span class="material-symbols-outlined">music_note</span>
+                </div>
+            </div>
+            <div class="now-playing-info">
+                <div class="track-status">Now Playing</div>
+                <h3 id="current-track-title">No track playing</h3>
+                <p id="current-track-artist">Unknown Artist</p>
+                <div class="progress-section">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <div class="time-display">
+                        <span id="current-time">0:00</span>
+                        <span id="total-time">0:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="playback-controls">
+                <button id="prev-track-btn" class="control-btn" title="Previous Track">
+                    <span class="material-symbols-outlined">skip_previous</span>
+                </button>
+                <button id="next-track-btn" class="control-btn" title="Next Track">
+                    <span class="material-symbols-outlined">skip_next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Queue Management -->
+    <div id="queue-section">
+        <div class="queue-header">
+            <h3>Queue</h3>
+            <div class="queue-actions">
+                <button id="add-to-queue-btn" class="action-btn">
+                    <span class="material-symbols-outlined">add</span>
+                    Add Songs
+                </button>
+                <button id="clear-queue-btn" class="action-btn danger">
+                    <span class="material-symbols-outlined">clear_all</span>
+                    Clear Queue
+                </button>
+            </div>
+        </div>
+        <div id="queue-list" class="queue-list">
+            <!-- Queue items will be populated here -->
+        </div>
+    </div>
+</div>
+
+<!-- Add Songs to Queue Modal -->
+<div id="add-songs-modal" class="modal">
+    <div class="modal-content">
+        <span id="close-add-songs-modal" class="close-btn material-symbols-outlined">close</span>
+        <h2>Add Songs to Queue</h2>
+        <div class="search-section">
+            <input type="text" id="song-search-input" placeholder="Search for songs...">
+        </div>
+        <div class="available-songs" id="available-songs">
+            <!-- Available songs will be populated here -->
+        </div>
+    </div>
+</div>
+
+<!-- Clear Queue Confirmation Modal -->
+<div id="clear-queue-modal" class="modal">
+    <div class="modal-content small-modal">
+        <h2>Clear Queue</h2>
+        <p>Are you sure you want to clear the entire queue? This action cannot be undone.</p>
+        <div class="modal-actions">
+            <button id="cancel-clear-btn" class="cancel-btn">Cancel</button>
+            <button id="confirm-clear-btn" class="danger-btn">Clear Queue</button>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,106 @@
+<!-- <link rel="stylesheet" href="/styles/library.css" /> -->
+<div id="music-view">
+    <div id="library-header">
+        <h2>Library</h2>
+        <div id="upload-btn">
+            <div class="icon material-symbols-outlined">upload</div>
+            <div class="btn-label">Upload Song</div>
+        </div>
+    </div>
+    <div id="music-list" class="music-grid">
+        <div class="music-card">
+            <div class="song-image">
+                <img src="/images/daydreams.jpg" alt="Album Art" />
+            </div>
+            <div class="song-details">
+                <div class="song-title">Daydreams</div>
+                <div class="artist-name">Effin & NGHTMRE</div>
+                <div class="label-name">Label Name</div>
+            </div>
+            <button class="add-to-playlist-btn material-symbols-outlined" onclick="openPlaylistModal('song1')">more_vert</button>
+        </div>
+
+        <div class="music-card">
+            <div class="song-image">
+                <img src="/images/daydreams.jpg" alt="Album Art" />
+            </div>
+            <div class="song-details">
+                <div class="song-title">Daydreams</div>
+                <div class="artist-name">Effin & NGHTMRE</div>
+                <div class="label-name">Label Name</div>
+            </div>
+            <button class="add-to-playlist-btn material-symbols-outlined" onclick="openPlaylistModal('song1')">more_vert</button>
+        </div>
+
+        <div class="music-card">
+            <div class="song-image">
+                <img src="/images/daydreams.jpg" alt="Album Art" />
+            </div>
+            <div class="song-details">
+                <div class="song-title">Daydreams</div>
+                <div class="artist-name">Effin & NGHTMRE</div>
+                <div class="label-name">Label Name</div>
+            </div>
+            <button class="add-to-playlist-btn material-symbols-outlined" onclick="openPlaylistModal('song1')">more_vert</button>
+        </div>
+    </div>
+</div>
+<div id="upload-music-view">
+    <div class="upload-music-header">
+        <button id="back-to-music-btn" class="back-btn">
+            <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div class="upload-music-header-content">
+            <h2>Upload Music</h2>
+        </div>
+    </div>
+    <form id="upload-music-form" action="/upload" method="post" enctype="multipart/form-data">
+        <div class="upload-music-content">
+            <div class="form-group">
+                <input type="text" id="song-title" name="name" placeholder="Song Title" />
+            </div>
+            <div class="form-group">
+                <input type="text" id="artist-name" name="artist" placeholder="Artist Name" />
+            </div>
+            <div class="form-group">
+                <input type="text" id="label-name" name="label" placeholder="Record Label/Publisher" />
+            </div>
+            <div class="form-group file-input-group">
+                <label for="audio-file" class="choose-file-btn">
+                    <span class="material-symbols-outlined">upload</span>
+                    <span class="file-btn-label">Upload</span>
+                </label>
+                <input type="file" id="audio-file" name="music" accept="audio/*" />
+            </div>
+            <button type="submit" id="upload-song-btn" class="upload-song-btn">Upload Song</button>
+        </div>
+    </form>
+</div>
+<div id="playlist-modal" class="modal">
+    <div class="modal-content">
+        <span id="closeModalBtn" class="close-btn material-symbols-outlined" onclick="closePlaylistModal()">close</span>
+        <h2>Select Playlist</h2>
+        <div id="playlist-list">
+            <div class="playlist-item no-select" onclick="selectPlaylist('default')">
+                <div class="add-btn material-symbols-outlined">playlist_add</div>
+                <div class="playlist-name">Default</div>
+            </div>
+            <div class="playlist-item no-select" onclick="selectPlaylist('default')">
+                <div class="add-btn material-symbols-outlined">playlist_remove</div>
+                <div class="playlist-name">Pop/EDM</div>
+            </div>
+            <div class="playlist-item no-select" onclick="selectPlaylist('default')">
+                <div class="add-btn material-symbols-outlined">playlist_remove</div>
+                <div class="playlist-name">Rock</div>
+            </div>
+            <div class="playlist-item no-select" onclick="selectPlaylist('default')">
+                <div class="add-btn material-symbols-outlined">playlist_add</div>
+                <div class="playlist-name">Hard Rock</div>
+            </div>
+            <div class="playlist-item no-select" onclick="selectPlaylist('default')">
+                <div class="add-btn material-symbols-outlined">playlist_add</div>
+                <div class="playlist-name">Country</div>
+            </div>
+        </div>
+    </div>
+</div>

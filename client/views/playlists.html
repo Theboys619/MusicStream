@@ -1,0 +1,101 @@
+<!-- <link rel="stylesheet" href="/styles/playlists.css" /> -->
+<!-- Playlists List View -->
+<div id="playlists-list-view">
+    <div id="playlists-header">
+        <h2>Playlists</h2>
+        <div id="create-playlist-btn">
+            <div class="icon material-symbols-outlined">add</div>
+            <div class="btn-label">Create Playlist</div>
+        </div>
+    </div>
+    <div id="playlists-grid" class="playlists-grid">
+        <!-- Playlists will be populated here by JavaScript -->
+    </div>
+</div>
+
+<!-- Playlist Detail View -->
+<div id="playlist-detail-view" style="display: none;">
+    <!-- Playlist Header Section -->
+    <div id="playlist-header">
+        <button id="back-to-playlists-btn" class="back-btn">
+            <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div class="playlist-header-content">
+            <div class="playlist-cover">
+                <img id="playlist-cover-img" src="/images/daydreams.jpg" alt="Playlist Cover" />
+                <div class="playlist-cover-fallback material-symbols-outlined">library_music</div>
+            </div>
+            <div class="playlist-info">
+                <div class="playlist-type">Playlist</div>
+                <h1 id="playlist-title">Playlist Name</h1>
+                <div class="playlist-meta">
+                    <span id="playlist-song-count">0 songs</span>
+                </div>
+            </div>
+        </div>
+        <div class="playlist-actions">
+            <button id="add-to-queue-btn" class="add-to-queue-btn">
+                <span class="material-symbols-outlined">add</span>
+                Add To Queue
+            </button>
+            <button id="remove-playlist-btn" class="remove-playlist-btn">
+                <span class="material-symbols-outlined">delete</span>
+                Remove Playlist
+            </button>
+        </div>
+    </div>
+
+    <!-- Songs List -->
+    <div id="playlist-songs" class="music-grid">
+        <!-- Songs will be populated here by JavaScript -->
+    </div>
+</div>
+
+<!-- Create Playlist Modal -->
+<div id="create-playlist-modal" class="modal">
+    <div class="modal-content">
+        <span id="closeCreatePlaylistModalBtn" class="close-btn material-symbols-outlined">close</span>
+        <h2>Create New Playlist</h2>
+        <div class="form-group">
+            <input type="text" id="new-playlist-name" placeholder="Enter playlist name..." />
+        </div>
+        <div class="modal-actions">
+            <button id="cancel-create-btn" class="cancel-btn">Cancel</button>
+            <button id="save-playlist-btn" class="save-btn">Create Playlist</button>
+        </div>
+    </div>
+</div>
+
+<!-- Remove Playlist Confirmation Modal -->
+<div id="remove-playlist-modal" class="modal">
+    <div class="modal-content small-modal">
+        <h2>Remove Playlist</h2>
+        <p>Are you sure you want to remove "<span id="remove-playlist-name"></span>"? This action cannot be undone.</p>
+        <div class="modal-actions">
+            <button id="cancel-remove-btn" class="cancel-btn">Cancel</button>
+            <button id="confirm-remove-btn" class="remove-btn">Remove</button>
+        </div>
+    </div>
+</div>
+
+<!-- Add To Queue Modal with ability to select which zone to add to -->
+<div id="add-to-queue-modal" class="modal">
+    <div class="modal-content">
+        <span id="closeAddToQueueModalBtn" class="close-btn material-symbols-outlined">close</span>
+        <h2>Add To Queue</h2>
+        <div id="zones-list" class="zones-list">
+            <div class="zone-item no-select">
+                <div class="add-btn material-symbols-outlined">playlist_add</div>
+                <div class="zone-name">Living Room</div>
+            </div>
+            <div class="zone-item no-select">
+                <div class="add-btn material-symbols-outlined">playlist_remove</div>
+                <div class="zone-name">Bedroom</div>
+            </div>
+            <div class="zone-item no-select">
+                <div class="add-btn material-symbols-outlined">playlist_add</div>
+                <div class="zone-name">Kitchen</div>
+            </div>
+        </div>
+    </div>
+</div>

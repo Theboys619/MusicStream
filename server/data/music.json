@@ -1,0 +1,28 @@
+[
+  {
+    "id": "effin-nghtmre-daydreams",
+    "uploadDate": "2024-06-15T12:34:56Z",
+    "filename": "1 Effin NGHTMRE Daydreams - Effin.mp3",
+    "originalname": "1 Effin NGHTMRE Daydreams - Effin.mp3",
+    "name": "Daydreams",
+    "label": "Single",
+    "artist": "Effin, NGHTMRE",
+    "mimetype": "audio/mpeg",
+    "size": 5432100,
+    "bitrate": 320000,
+    "duration": 228
+  },
+  {
+    "id": "4f33834b-997c-4b54-9b02-a72614278dd7",
+    "uploadDate": "2025-10-30T19:07:23.318Z",
+    "originalname": "OSSIEN - CHAMELEON.mp3",
+    "filename": "OSSIEN - CHAMELEON.mp3-1761851243215.mp3",
+    "artist": "Ossien",
+    "name": "Chameleon",
+    "label": "Single",
+    "mimetype": "audio/mpeg",
+    "size": 4113992,
+    "bitrate": 130263,
+    "duration": 252.656259
+  }
+]

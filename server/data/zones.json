@@ -1,0 +1,30 @@
+[
+  {
+    "name": "default",
+    "display": "Default",
+    "queue": [
+      "effin-nghtmre-daydreams",
+      "4f33834b-997c-4b54-9b02-a72614278dd7"
+    ]
+  },
+  {
+    "name": "popedm",
+    "display": "Pop/EDM",
+    "queue": []
+  },
+  {
+    "name": "rock",
+    "display": "Rock",
+    "queue": []
+  },
+  {
+    "name": "hardrock",
+    "display": "Hard Rock",
+    "queue": []
+  },
+  {
+    "name": "country",
+    "display": "Country",
+    "queue": []
+  }
+]

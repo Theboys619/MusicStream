@@ -1,0 +1,280 @@
+#library-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+
+    /* background-color: var(--bg-secondary); */
+
+    padding: 1rem 1.5rem;
+}
+
+#library-header h2 {
+    margin: 0;
+    font-size: 24px;
+    color: var(--text-primary);
+}
+
+#upload-btn {
+    background-color: var(--active-bg);
+    border: none;
+    color: var(--text-primary);
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+
+    transition: ease-in-out 0.2s;
+
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+}
+
+#upload-btn:hover {
+    background-color: var(--hover-bg);
+}
+
+#upload-btn .icon {
+    font-size: 18px;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+#upload-btn .btn-label {
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+}
+
+.music-grid {
+    display: grid;
+    grid-template-rows: auto;
+    /* gap: 20px; */
+    /* padding: 20px; */
+}
+
+.music-card {
+    background: var(--bg-primary);
+    padding: 12px;
+    transition: transform 0.2s;
+
+    display: grid;
+
+    grid-template-columns: auto 1fr auto;
+    gap: 8px;
+}
+
+.music-card:hover {
+    background: var(--bg-tertiary);
+    transition: ease-in-out 0.2s;
+}
+
+.song-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.song-image img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.song-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2px;
+}
+
+.song-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--text-primary);
+    /* margin-bottom: 8px; */
+}
+
+.artist-name {
+    font-size: 12px;
+    color: var(--text-muted);
+    /* margin-bottom: 8px; */
+}
+
+.label-name {
+    color: var(--text-muted);
+    font-size: 10px;
+    /* margin-bottom: 16px; */
+}
+
+.add-to-playlist-btn {
+    background: none;
+    color: var(--text-muted);
+    border: none;
+    /* padding: 10px 16px; */
+    /* border-radius: 4px; */
+    cursor: pointer;
+    /* width: 100%; */
+}
+
+#playlist-list {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.playlist-item {
+    display: flex;
+    flex-direction: row;
+
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: ease-in-out 0.2s;
+
+    vertical-align: middle;
+
+    gap: 6px;
+}
+
+.playlist-item .add-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 24px;
+}
+
+.playlist-item .playlist-name {
+    font-size: 14px;
+    /* font-weight: bold; */
+    align-self: center;
+}
+
+.playlist-item:hover {
+    background: var(--hover-bg);
+}
+.playlist-item:active {
+    background: var(--active-bg);
+}
+
+#upload-music-view {
+    display: none;
+
+    grid-template-rows: auto;
+}
+
+.view {
+    grid-template-rows: auto;
+}
+
+/* .view-content { */
+    /* padding: 20px; */
+    /* margin-top: 4px; */
+/* } */
+
+.upload-music-header, .header {
+    /* background: var(--bg-secondary); */
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+    min-height: 86px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-left {
+    /* align-items: normal; */
+    justify-content: unset !important;
+    border-bottom: unset !important;
+
+    min-height: 66px;
+    padding: 1rem 1.5rem;
+}
+
+.header-title {
+    font-size: 24px;
+    color: var(--text-primary);
+}
+
+.upload-music-header-content, .header-content {
+    display: flex;
+}
+
+#upload-music-form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+    margin-top: 20px;
+    padding: 0 20px 20px 20px;
+}
+
+.upload-music-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.file-input-group {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+}
+
+.file-input-group label {
+    color: var(--text-primary);
+
+    background-color: var(--bg-secondary);
+
+    padding: 8px 12px;
+    border-radius: 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+}
+
+.file-input-group .file-btn-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+
+    gap: 4px;
+}
+
+.upload-music-content input[type="file"] {
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.upload-music-content input[type="file"]::file-selector-button {
+    display: none;
+}
+
+#upload-song-btn {
+    background-color: var(--active-bg);
+    border: none;
+    color: var(--text-primary);
+    padding: 16px 12px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+
+    width: 100%;
+    justify-self: center;
+    align-self: center;
+
+    transition: ease-in-out 0.2s;
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jimmy Stream</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+    <link rel="stylesheet" href="/styles/player.css" />
+    <link rel="stylesheet" href="/styles/material.css" />
+    <link rel="stylesheet" href="/styles/playlists.css" />
+    <link rel="stylesheet" href="/styles/library.css" />
+    <link rel="stylesheet" href="/styles/zones.css" />
+    <meta name="theme-color" content="#0f0f0f" />
+</head>
+<body class="no-select">
+    <nav id="nav">
+        <ul class="nav-links">
+            <li id="home-btn" class="nav-btn no-select active">
+                <div class="material-symbols-filled">home</div>
+                <div class="nav-btn-label">Home</div>
+            </li>
+            <li id="playlists-btn" class="nav-btn no-select">
+                <div class="material-symbols-outlined">library_music</div>
+                <div class="nav-btn-label">Playlists</div>
+            </li>
+            <li id="zones-btn" class="nav-btn no-select">
+                <div class="material-symbols-outlined">host</div>
+                <div class="nav-btn-label">Zones</div>
+            </li>
+        </ul>
+    </nav>
+    <main id="content"><div id="container"></div></main>
+    <div id="player" class="no-select">
+        <div id="now-playing">
+            <div id="now-playing-image">
+                <img src="/images/daydreams.jpg" alt="Album Art" />
+            </div>
+            <div id="now-playing-details">
+                <div id="now-playing-title">Daydreams</div>
+                <div id="now-playing-artist">Effin & NGHTMRE</div>
+            </div>
+        </div>
+        <div id="progress-bar">
+            <div id="progress-track"></div>
+            <div id="progress"></div>
+            <div id="progress-head"></div>
+        </div>
+        <div id="player-time">
+            <div id="time-elapsed">0:00</div>
+            <div id="time-separator">|</div>
+            <div id="time-total">3:30</div>
+        </div>
+    </div>
+        <!-- Add To Queue Modal Song Only with ability to select which zone to add to -->
+    <div id="song-to-queue-modal" class="modal">
+        <div class="modal-content">
+            <span id="closeSongToQueueModalBtn" class="close-btn material-symbols-outlined">close</span>
+            <h2>Select Zone</h2>
+            <div id="queue-zones" class="zones-list">
+                <div class="zone-item no-select">
+                    <div class="add-btn material-symbols-outlined">playlist_add</div>
+                    <div class="zone-name">Living Room</div>
+                </div>
+                <div class="zone-item no-select">
+                    <div class="add-btn material-symbols-outlined">playlist_remove</div>
+                    <div class="zone-name">Bedroom</div>
+                </div>
+                <div class="zone-item no-select">
+                    <div class="add-btn material-symbols-outlined">playlist_add</div>
+                    <div class="zone-name">Kitchen</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/scripts/zones.js"></script>
+    <script src="/scripts/library.js"></script>
+    <script src="/scripts/main.js"></script>
+    <script src="/scripts/player.js"></script>
+    <script src="/scripts/playlists.js"></script>
+</body>
+</html>
